@@ -1,1 +1,4 @@
 .DS_Store
+
+# Historical source images — kept locally for reference, never committed
+docs/reference/source-images/
