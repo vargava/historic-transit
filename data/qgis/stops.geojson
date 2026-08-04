@@ -1,0 +1,845 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.286743,
+          37.8521331
+        ]
+      },
+      "properties": {
+        "stopId": "1-01",
+        "stopName": "Ashby & San Pablo",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Ashby Avenue & San Pablo Avenue (2 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2850706,
+          37.8469338
+        ]
+      },
+      "properties": {
+        "stopId": "1-02",
+        "stopName": "Alcatraz & San Pablo",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Alcatraz Avenue & San Pablo Avenue (2 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2831027,
+          37.8408347
+        ]
+      },
+      "properties": {
+        "stopId": "1-03",
+        "stopName": "Stanford & San Pablo",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Stanford Avenue & San Pablo Avenue (4 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2815331,
+          37.8363694
+        ]
+      },
+      "properties": {
+        "stopId": "1-04",
+        "stopName": "48 St & San Pablo",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 48th Street & San Pablo Avenue)",
+        "notes": "San Pablo Ave runs at an angle through this block; exact 48th St crossing is a best estimate, not a confirmed geocode."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2799301,
+          37.8309696
+        ]
+      },
+      "properties": {
+        "stopId": "1-05",
+        "stopName": "San Pablo & 40 St",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as San Pablo Avenue & 40th Street (4 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2755152,
+          37.817658
+        ]
+      },
+      "properties": {
+        "stopId": "1-06",
+        "stopName": "27 St & San Pablo",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 27th Street & San Pablo Avenue (5 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2739164,
+          37.8126953
+        ]
+      },
+      "properties": {
+        "stopId": "1-07",
+        "stopName": "San Pablo & W Grand",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as San Pablo Avenue & West Grand Avenue (4 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2720567,
+          37.8029476
+        ]
+      },
+      "properties": {
+        "stopId": "1-08",
+        "stopName": "Broadway & 12 St",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Broadway & 12th Street)",
+        "notes": "Downtown Oakland interchange hub shared with multiple routes on the map; exact routing between San Pablo Ave and E 14th St through downtown is inferred, not directly traced."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2087313,
+          37.7695004
+        ]
+      },
+      "properties": {
+        "stopId": "1-09",
+        "stopName": "50 Ave & E 14 St",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 50th Avenue & International Boulevard (2 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1995429,
+          37.7651209
+        ]
+      },
+      "properties": {
+        "stopId": "1-10",
+        "stopName": "Seminary & E 14 St",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Seminary Avenue & International Boulevard)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1937227,
+          37.7624108
+        ]
+      },
+      "properties": {
+        "stopId": "1-11",
+        "stopName": "66 Ave & E 14 St",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 66th Avenue & International Boulevard (3 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1871049,
+          37.7592108
+        ]
+      },
+      "properties": {
+        "stopId": "1-12",
+        "stopName": "73 Ave & E 14 St",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 73rd Avenue & International Boulevard (2 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1794973,
+          37.7556459
+        ]
+      },
+      "properties": {
+        "stopId": "1-13",
+        "stopName": "82 Ave & E 14 St",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 82nd Avenue & International Boulevard (3 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1706016,
+          37.7443662
+        ]
+      },
+      "properties": {
+        "stopId": "1-14",
+        "stopName": "98 Ave & E 14 St",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 98th Avenue & International Boulevard (2 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1667912,
+          37.7392286
+        ]
+      },
+      "properties": {
+        "stopId": "1-15",
+        "stopName": "105 Ave & E 14 St",
+        "routeId": "1",
+        "routeName": "Oakland - 105 Ave",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 105th Avenue & International Boulevard (2 candidates, picked nearest))",
+        "notes": "Route 1 terminus at the San Leandro border, per map legend 'Oakland - 105 Ave'."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1820184,
+          37.7696222
+        ]
+      },
+      "properties": {
+        "stopId": "A-01",
+        "stopName": "Havenscourt & Bancroft",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Havenscourt Boulevard & Bancroft Avenue)",
+        "notes": "Elmhurst terminus; exact modern intersection of Havenscourt Blvd & Bancroft Ave estimated from general Elmhurst geography, moderate confidence."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1913524,
+          37.7708577
+        ]
+      },
+      "properties": {
+        "stopId": "A-02",
+        "stopName": "Seminary & Bancroft",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Seminary Avenue & Bancroft Avenue)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.197248,
+          37.7716296
+        ]
+      },
+      "properties": {
+        "stopId": "A-03",
+        "stopName": "55 Ave & Bancroft",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 55th Avenue & Bancroft Avenue)",
+        "notes": "Lower-confidence estimate; Bancroft Ave's exact path at 55th Ave was approximated."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2007883,
+          37.7717646
+        ]
+      },
+      "properties": {
+        "stopId": "A-04",
+        "stopName": "Fairfax & Bancroft",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Fairfax Avenue & Bancroft Avenue)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2075851,
+          37.7717847
+        ]
+      },
+      "properties": {
+        "stopId": "A-05",
+        "stopName": "Bond & Bancroft",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Bond Street & Bancroft Avenue)",
+        "notes": "Lower-confidence estimate; small residential street, approximate location."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2087313,
+          37.7695004
+        ]
+      },
+      "properties": {
+        "stopId": "A-06",
+        "stopName": "50 Ave & E 14 St",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 50th Avenue & International Boulevard (2 candidates, picked nearest))",
+        "notes": "Shared corridor point with route 1."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2720567,
+          37.8029476
+        ]
+      },
+      "properties": {
+        "stopId": "A-07",
+        "stopName": "Broadway & 12 St",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Broadway & 12th Street)",
+        "notes": "Downtown Oakland interchange hub shared with route 1 and others."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2708392,
+          37.8024695
+        ]
+      },
+      "properties": {
+        "stopId": "A-08",
+        "stopName": "Franklin & 12 St",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Franklin Street & 12th Street)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.26966,
+          37.8020066
+        ]
+      },
+      "properties": {
+        "stopId": "A-09",
+        "stopName": "Webster & 12 St",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Webster Street & 12th Street)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2684754,
+          37.8015489
+        ]
+      },
+      "properties": {
+        "stopId": "A-10",
+        "stopName": "Harrison & 12 St",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Harrison Street & 12th Street)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2637544,
+          37.7996876
+        ]
+      },
+      "properties": {
+        "stopId": "A-11",
+        "stopName": "Oak & 12 St",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Oak Street & 12th Street)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.275008,
+          37.8006779
+        ]
+      },
+      "properties": {
+        "stopId": "A-12",
+        "stopName": "Washington & 8 St",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Washington Street & 8th Street)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2775943,
+          37.7965489
+        ]
+      },
+      "properties": {
+        "stopId": "A-13",
+        "stopName": "Washington & 2 St",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Washington Street & 2nd Street)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2763146,
+          37.7960467
+        ]
+      },
+      "properties": {
+        "stopId": "A-14",
+        "stopName": "Broadway & 2 St",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Broadway & 2nd Street (2 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2739164,
+          37.8126953
+        ]
+      },
+      "properties": {
+        "stopId": "A-15",
+        "stopName": "San Pablo & W Grand",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as San Pablo Avenue & West Grand Avenue (4 candidates, picked nearest))",
+        "notes": "Shared corridor point with route 1."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2896344,
+          37.8168297
+        ]
+      },
+      "properties": {
+        "stopId": "A-16",
+        "stopName": "Peralta & W Grand",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Peralta Street & West Grand Avenue)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2887336,
+          37.8117721
+        ]
+      },
+      "properties": {
+        "stopId": "A-17",
+        "stopName": "16 St & Poplar",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as 16th Street & Poplar Street)",
+        "notes": "Poplar St corridor mostly removed for I-880/I-980 freeway construction; location is a best estimate along the historic street's former path."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2928807,
+          37.8127218
+        ]
+      },
+      "properties": {
+        "stopId": "A-18",
+        "stopName": "Peralta & 16 St",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Peralta Street & 16th Street)",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2971397,
+          37.8154844
+        ]
+      },
+      "properties": {
+        "stopId": "A-19",
+        "stopName": "16 St Station",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "original-aligned",
+        "geocodeSource": "nominatim (named place: \"16th Street Station, Oakland, CA\")",
+        "notes": "Former Southern Pacific 16th Street Station, West Oakland \u2014 a real surviving historic landmark building, so its coordinates are a confident, precisely-known geocode (not a street-centerline approximation)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2865266,
+          37.8314089
+        ]
+      },
+      "properties": {
+        "stopId": "A-20",
+        "stopName": "Emeryville (Key System Bridge Yard)",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "nominatim (named place: \"Emeryville, CA\")",
+        "notes": "Approximate location of the shared transbay interchange/yard near the Emeryville Bay Bridge approach shown on the map with all transbay route colors; exact historic yard footprint not confirmed."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.322308,
+          37.822697
+        ]
+      },
+      "properties": {
+        "stopId": "A-21",
+        "stopName": "Bay Bridge Trestle (transbay crossing)",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "derived (midpoint of A-20->A-22 valhalla-auto route across the Bay Bridge)",
+        "notes": "FLAGGED: no surviving rail right-of-way. This represents the historic Key System lower-deck trestle crossing of the San Francisco-Oakland Bay Bridge; the lower deck no longer carries rail (last used 1958, wire/track fully removed by 1963 per the map's own text). Coordinate is a rough mid-span placeholder along the Bay Bridge's approximate historic path, not a geocoded stop."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3968627,
+          37.7891195
+        ]
+      },
+      "properties": {
+        "stopId": "A-22",
+        "stopName": "San Francisco Transbay Terminal",
+        "routeId": "A",
+        "routeName": "Downtown Oakland",
+        "routeType": "transbay",
+        "rowStatus": "approximated",
+        "geocodeSource": "nominatim (named place: \"Salesforce Transit Center, San Francisco, CA\")",
+        "notes": "FLAGGED: no original Key System right-of-way or terminal building survives in San Francisco. Coordinate given is the modern Salesforce Transit Center / Transbay Terminal site, the closest present-day analog to the historic terminus, not a precise historic geocode."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2422216,
+          37.8115556
+        ]
+      },
+      "properties": {
+        "stopId": "18-01",
+        "stopName": "Mandana & Lakeshore Ave",
+        "routeId": "18",
+        "routeName": "Lake Shore - Park Boulevard",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Mandana Boulevard & Lakeshore Avenue (2 candidates, picked nearest))",
+        "notes": "Unverified terminus area near the Lake Merritt/Crocker Highlands end of the route; sourced from a lower-confidence, unverified search snippet."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2543605,
+          37.8005794
+        ]
+      },
+      "properties": {
+        "stopId": "18-02",
+        "stopName": "Lakeshore Ave & E 18th St",
+        "routeId": "18",
+        "routeName": "Lake Shore - Park Boulevard",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Lakeshore Avenue & East 18th Street (3 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2720567,
+          37.8029476
+        ]
+      },
+      "properties": {
+        "stopId": "18-03",
+        "stopName": "Broadway & 12 St (Downtown Oakland)",
+        "routeId": "18",
+        "routeName": "Lake Shore - Park Boulevard",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Broadway & 12th Street)",
+        "notes": "Downtown Oakland routing inferred generically (shared hub with other routes); no route-18-specific downtown alignment was found."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2337243,
+          37.8040411
+        ]
+      },
+      "properties": {
+        "stopId": "18-04",
+        "stopName": "Park Blvd & MacArthur Blvd (Dimond District)",
+        "routeId": "18",
+        "routeName": "Lake Shore - Park Boulevard",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Park Boulevard & MacArthur Boulevard (2 candidates, picked nearest))",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2323577,
+          37.8050055
+        ]
+      },
+      "properties": {
+        "stopId": "18-05",
+        "stopName": "Park Blvd & Excelsior Ave (Leimert)",
+        "routeId": "18",
+        "routeName": "Lake Shore - Park Boulevard",
+        "routeType": "local",
+        "rowStatus": "approximated",
+        "geocodeSource": "overpass (matched as Park Boulevard & Excelsior Avenue)",
+        "notes": "Plausible second terminus near the Leimert/Melrose Heights neighborhood, based on the unverified 'looping back up Park Boulevard to Leimert' search snippet; not independently confirmed."
+      }
+    }
+  ]
+}

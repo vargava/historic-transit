@@ -2,3 +2,6 @@
 
 # Historical source images — kept locally for reference, never committed
 docs/reference/source-images/
+
+# Cached Nominatim/Overpass/OSRM responses from data/scripts/enrich-routes.mjs
+data/scripts/.cache/

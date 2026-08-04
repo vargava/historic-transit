@@ -1,0 +1,62 @@
+{
+  "_comment": "Transcribed from Key System Transit Lines punch-style transfer tickets in docs/reference/source-images/. These two tickets (San Pablo 73, Hayward 80/81/82/82A) are standalone corridors OUTSIDE the 12 local + 6 transbay routes catalogued elsewhere (data/routes.json) and are NOT mapped to any route id there. They exist to document real historic headway evidence used to derive the project's default synthesized-schedule assumption (see FOLLOWUPS.md items 1 and 5).",
+  "ticketSources": [
+    {
+      "routeLabel": "San Pablo 73",
+      "direction": "Northbound",
+      "transferLetter": "N",
+      "ticketNumber": "001769",
+      "formNo": "1128",
+      "serviceSpan": "6 AM - Midnight",
+      "headwayMinutesPastHour": [0, 20, 40],
+      "headwayMinutes": 20,
+      "fareZones": [
+        { "column": "West of Jefferson", "zoneNumber": 5 },
+        { "column": "South of 22nd St.", "zoneNumber": 4 },
+        { "column": "22nd St. to Armory", "zoneNumber": 3 },
+        { "column": "(base/short zone, header partly illegible)", "zoneNumber": 2 }
+      ],
+      "hourRows": [
+        "6 AM", "7 AM", "8 AM",
+        "9 AM", "10 AM", "11 AM", "12 NOON",
+        "1 PM", "2 PM", "3 PM", "4 PM",
+        "5 PM", "6 PM", "7 PM", "8 PM",
+        "9 PM", "10 PM", "11 PM", "12 MIDNITE"
+      ],
+      "restrictionText": "NOT GOOD FOR STOPOVER NOR RETURN TRIP",
+      "notes": "Ticket header text ('THIS LETTER AND NUMBER AT [TIME] TRANSFER WAS ISSUED / THE DATE OF ISSUE'-type boilerplate explaining that the punched letter, number, hour, and minute mark when/where the transfer was issued) is printed in very small type and only partially legible from the source image; transcribed as best-effort paraphrase, not verbatim. Zone-number-to-column mapping (2/3/4/5 reading right to left under the printed columns) is read directly off the ticket; the leftmost/'2' column's own header text was not fully legible."
+    },
+    {
+      "routeLabel": "Hayward 80/81/82/82A",
+      "direction": "To Hayward, South Zone (i.e. southbound toward Hayward)",
+      "transferLetter": "T",
+      "ticketNumber": "004835",
+      "formNo": "1157",
+      "serviceSpan": "6 AM - Midnight",
+      "headwayMinutesPastHour": [0, 20, 40],
+      "headwayMinutes": 20,
+      "fareZones": [
+        { "column": "Below 142nd St.", "zoneNumber": 5 },
+        { "column": "142nd St. to 172nd St., w. Lewelling", "zoneNumber": 4 },
+        { "column": "East of 172nd St., Lewelling", "zoneNumber": 3 },
+        { "column": "(base/short zone, header partly illegible)", "zoneNumber": 2 }
+      ],
+      "hourRows": [
+        "6 AM", "7 AM", "8 AM",
+        "9 AM", "10 AM", "11 AM", "12 NOON",
+        "1 PM", "2 PM", "3 PM", "4 PM",
+        "5 PM", "6 PM", "7 PM", "8 PM",
+        "9 PM", "10 PM", "11 PM", "12 MIDNITE"
+      ],
+      "restrictionText": "NOT GOOD FOR STOPOVER NOR RETURN TRIP",
+      "notes": "Ticket covers four route numbers (80, 81, 82, 82A) sharing one southbound 'South Zone' fare/transfer scheme into Hayward. 'Lewelling' (as in Lewelling Blvd, near San Lorenzo/Ashland just north of Hayward) read with moderate confidence from small print; could plausibly be a variant spelling on the original ticket. Same small-type boilerplate caveat as the San Pablo 73 ticket applies to the header explanatory text."
+    }
+  ],
+  "defaultAssumption": {
+    "headwayMinutesPastHour": [0, 20, 40],
+    "headwayMinutes": 20,
+    "serviceSpan": "6 AM - Midnight",
+    "basis": "Derived from the San Pablo 73 (northbound) and Hayward 80/81/82/82A (southbound, South Zone) ticket sources above; both independently show an identical flat 20-minute headway (:00/:20/:40 past each hour) across the full 6 AM-midnight service span.",
+    "caveat": "This is a documented FALLBACK DEFAULT for synthesizing schedules for any Key System route that lacks its own ticket/timetable source, not a value derived from that specific route's own historical evidence. Whether peak-hour service ran more frequently than this flat off-peak-looking pattern is an open question — see FOLLOWUPS.md item 5 ('Whether peak-hour service should differ from the flat 20-min headway assumption once more timetable sources are gathered')."
+  }
+}
